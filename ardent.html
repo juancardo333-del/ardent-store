@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Street Style | La Tienda</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Música de fondo (Reemplaza el link en 'src') -->
+<div class="audio-container">
+    <!-- El atributo 'muted' permite que el autoplay funcione en la mayoría de navegadores -->
+    <audio id="miMusica" autoplay loop muted>
+        <source src="Calle pero elegante - Tego Calderon (Letras).mp3" type="audio/mpeg">
+    </audio>
+    <button onclick="quitarSilencio()" id="btnSonido">ACTIVAR SONIDO 🔊</button>
+</div>
+
+    <header>
+        <div class="hero">
+            <!-- Aquí pones tu logo -->
+            <img src="imagenes/logo.jpeg" alt="Logo de la Tienda" class="main-logo">
+            <h1>ARDENT STORE</h1>
+            <p>El estilo que manda en la calle</p>
+        </div>
+    </header>
+
+    <main class="catalogo">
+        <h2>NUESTRO CATÁLOGO</h2>
+        
+        <div class="grid-productos">
+            <!-- Producto 1 -->
+            <div class="card">
+                <div class="foto-placeholder">
+                    <img src="imagenes/imagen1.png" alt="Producto 1">
+                </div>
+                <h3>Conjunto nike</h3>
+                <p>$550.000</p>
+                <button class="btn-buy">Ver más</button>
+            </div>
+
+            <!-- Producto 2 -->
+            <div class="card">
+                <div class="foto-placeholder">
+                    <img src="imagenes/imagen2.png" alt="Producto 2">
+                </div>
+                <h3>Conjuntos nike</h3>
+                <p>$550.000</p>
+                <button class="btn-buy">Ver más</button>
+            </div>
+
+            <!-- Producto 3 -->
+            <div class="card">
+                <div class="foto-placeholder">
+                    <img src="imagenes/gorra.jpeg" alt="Producto 3">
+                </div>
+                <h3>Gorra Nike</h3>
+                <p>$230,000</p>
+                <button class="btn-buy">Ver más</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 La Esquina Store - Medellín, Colombia</p>
+    </footer>
+
+
+    <script>
+    function quitarSilencio() {
+        const audio = document.getElementById('miMusica');
+        const btn = document.getElementById('btnSonido');
+        
+        audio.muted = false; // Quita el silencio
+        audio.play();        // Asegura que suene
+        btn.style.display = 'none'; // Desaparece el botón
+    }
+</script>
+
+</body>
+</html>
